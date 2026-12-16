@@ -30,3 +30,6 @@ mod tests {
 
 pub mod wire;
 pub mod http;
+
+pub mod abi;
+pub mod supervisor;
