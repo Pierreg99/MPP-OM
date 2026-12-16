@@ -1,14 +1,14 @@
 # 50 prioritized phases / 50 priorisierte Phasen
 
-Status A = authored, not tested; C = CI configured, not verified; O = open. No phase accepted without evidence. Sequence is dependency-first; only one bounded wave at a time.
+Status V = verified for the stated bounded scope; P = partial; A = authored, not tested; C = CI configured, not verified; O = open. No phase accepted without evidence. Sequence is dependency-first; only one bounded wave at a time.
 
 | ID | Deliverable | Status | Acceptance evidence |
 |---|---|---|---|
-| MP-01 | Core baseline | A | Runnable core baseline demonstration and relevant positive/negative tests at pinned commit |
-| MP-02 | Frame codec | A | Runnable frame codec demonstration and relevant positive/negative tests at pinned commit |
-| MP-03 | HTTP header validation | A | Runnable http header validation demonstration and relevant positive/negative tests at pinned commit |
-| MP-04 | Desktop CI | C | Successful Linux/Windows/macOS jobs at same commit |
-| MP-05 | Protocol interoperability | O | Runnable protocol interoperability demonstration and relevant positive/negative tests at pinned commit |
+| MP-01 | Core baseline | V | Runnable core baseline demonstration and relevant positive/negative tests at pinned commit |
+| MP-02 | Frame codec | V | Runnable frame codec demonstration and relevant positive/negative tests at pinned commit |
+| MP-03 | HTTP header validation | V | Runnable http header validation demonstration and relevant positive/negative tests at pinned commit |
+| MP-04 | Desktop CI | V | Successful Linux/Windows/macOS jobs at same commit |
+| MP-05 | Protocol interoperability | V | Runnable protocol interoperability demonstration and relevant positive/negative tests at pinned commit |
 | MP-06 | HTTP routing | O | Runnable http routing demonstration and relevant positive/negative tests at pinned commit |
 | MP-07 | Static file confinement | O | Runnable static file confinement demonstration and relevant positive/negative tests at pinned commit |
 | MP-08 | MIME mapping | O | Runnable mime mapping demonstration and relevant positive/negative tests at pinned commit |
@@ -16,7 +16,7 @@ Status A = authored, not tested; C = CI configured, not verified; O = open. No p
 | MP-10 | HTTP timeouts | O | Runnable http timeouts demonstration and relevant positive/negative tests at pinned commit |
 | MP-11 | Connection admission | O | Runnable connection admission demonstration and relevant positive/negative tests at pinned commit |
 | MP-12 | Graceful shutdown | O | Runnable graceful shutdown demonstration and relevant positive/negative tests at pinned commit |
-| MP-13 | Service supervisor | O | Runnable service supervisor demonstration and relevant positive/negative tests at pinned commit |
+| MP-13 | Service supervisor | V | Runnable service supervisor demonstration and relevant positive/negative tests at pinned commit |
 | MP-14 | Service configuration | O | Runnable service configuration demonstration and relevant positive/negative tests at pinned commit |
 | MP-15 | Health registry | O | Runnable health registry demonstration and relevant positive/negative tests at pinned commit |
 | MP-16 | Structured logs | O | Runnable structured logs demonstration and relevant positive/negative tests at pinned commit |
@@ -54,3 +54,5 @@ Status A = authored, not tested; C = CI configured, not verified; O = open. No p
 | MP-48 | iOS constrained mode | O | Runnable ios constrained mode demonstration and relevant positive/negative tests at pinned commit |
 | MP-49 | WASM demo | O | Runnable wasm demo demonstration and relevant positive/negative tests at pinned commit |
 | MP-50 | Release acceptance | O | Runnable release acceptance demonstration and relevant positive/negative tests at pinned commit |
+
+Wave 03 evidence: run 49785047824, 12 Linux Rust tests; 3/3 desktop ABI jobs; 12/12 directed HELLO pairs in Runtime run 49785184817. V for core baseline, frame, desktop CI and HELLO interoperability only; full production/security/native coverage not implied. Wave 04 new SDK pending. Project-specific V limited to window validation/lifecycle or direct-child supervisor/header validation.
